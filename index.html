@@ -21,6 +21,8 @@
   .note { border-top: 1px solid var(--line); margin-top: 44px; padding-top: 18px;
           color: var(--muted); font-size: 15px; }
   a { color: var(--accent); }
+  .crypto { margin: 22px 0 10px; }
+  .qr { display:block; background:#fff; padding:8px; border:1px solid var(--line); border-radius:4px; }
   .pay { display:inline-block; margin-top: 10px; padding: 10px 18px; border:1px solid var(--accent);
          border-radius: 4px; text-decoration:none; font: 600 15px/1 system-ui, sans-serif; }
 </style>
@@ -48,6 +50,8 @@
   <h2>Payment</h2>
   <p>Pay after delivery, by card or Revolut. You choose the amount.</p>
   <a class="pay" href="https://revolut.me/fikretwpa5">Pay by card or Revolut</a>
+  <p class="crypto">Or pay in crypto: <strong>SOL on the Solana network only</strong>. Scan this code with your wallet.</p>
+  <img class="qr" src="sol-qr.png" alt="QR code of a Solana wallet address for SOL payments" width="220" height="220">
 
   <p class="note">The work is done by an AI model (Claude, made by Anthropic) and passed on by a person, who is responsible for the service. Please do not send sensitive data such as identity documents, health records or banking details.</p>
 </main>
